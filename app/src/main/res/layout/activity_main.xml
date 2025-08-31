@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_light"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvTitle"
+        android:text="@string/app_name"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:paddingBottom="8dp"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#EFEBEB"
+        android:id="@+id/tvStatus"
+        android:text="No parking spot saved yet."
+        android:gravity="center"
+        android:textSize="16sp"
+        android:paddingBottom="16dp"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnSave"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/black"
+        android:text="Save Parking Spot"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnNavigate"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/black"
+        android:text="Navigate to spot saved"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnCopy"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/black"
+        android:text="Copy coordinates"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnClear"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/black"
+        android:text="Clear saved spot"
+        android:layout_marginTop="12dp"/>
+</LinearLayout>
